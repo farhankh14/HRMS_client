@@ -1,7 +1,7 @@
 import React from 'react'
 import Login from './Components/Login'
 import SignUp from './Components/SignUp'
-import { Routes, Route } from "react-router-dom";
+import { Routes, Route, Navigate } from "react-router-dom";
 import Panel from "./Components/Admin/Panel";
 import Dashboard from './Components/Admin/Dashboard';
 import Employees from './Components/Admin/Pages/Employees';
@@ -19,6 +19,7 @@ const App = () => {
   return (
     <div>
       <Routes>
+        <Route path="/" element={<Navigate to="/Login" replace />} />
         <Route path="/Login" element={<Login />}></Route>
         <Route path="/SignUp" element={<SignUp />}></Route>
 
