@@ -19,7 +19,7 @@ const App = () => {
   return (
     <div>
       <Routes>
-        <Route path="/Login" element={<Login />}></Route>
+        <Route path="/" element={<Login />}></Route>
         <Route path="/SignUp" element={<SignUp />}></Route>
 
         <Route path="/admin" element={<Panel />}>
